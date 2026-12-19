@@ -1,0 +1,20 @@
+{
+  "name": "multimodal-inputs",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.79.0",
+    "pdf-parse": "^2.4.5"
+  }
+}

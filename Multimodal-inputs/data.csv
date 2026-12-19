@@ -1,0 +1,4 @@
+Bill_Number,Bill_Date,Due_Date,Seller_Name,Customer_Name,Item_Description,Quantity,Unit_Price,Tax_Rate,Line_Total
+INV-1001,2026-12-19,2027-01-03,ABC Solutions,Rohan Sharma,Web Design Service,1,15000.00,18%,17700.00
+INV-1001,2026-12-19,2027-01-03,ABC Solutions,Rohan Sharma,Domain Registration (1 Year),1,1000.00,18%,1180.00
+INV-1001,2026-12-19,2027-01-03,ABC Solutions,Rohan Sharma,Cloud Hosting Setup,2,2500.00,18%,5900.00
