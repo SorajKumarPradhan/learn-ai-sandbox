@@ -70,4 +70,3 @@ if (call && call.type === "function") {
 } else {
   console.log("AI:", aiMsg?.content);
 }
-console.log(JSON.stringify(messages, null, 2));
