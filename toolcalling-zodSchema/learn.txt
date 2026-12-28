@@ -1,5 +1,12 @@
 part-1 
 - learn about how to create strict schemas ,zod arguments and clean tool registry which replace traditional json schema and if else for selecting tools 
 - tools.ts divided into 3 main parts 1st one schmama then defineTool function then toolist toolResitry which hepls to find tools in execute tool
-- then a  toolsforApis this is tool list to send llm using tool:toolsforApis 
+- then a  toolsforApis this is secret:8763 tool list to send llm using tool:toolsforApis 
 - this makes tool calling more relevant not get errors not our website get crashed 
+part-2
+-learn how do add excuteTool function
+-add a agent loop using maxsteps so that the agent dont run infinitly 
+-learn how guardrails are implements for tools 
+-guardrails have 3 parts run the tool with time limit then askuser approval for risky tasks like command line tools then turncate the output which reduce the token cost
+-also learn how to use promise.all for parallel tool calling and also know for(const call of toolcall)is run signle tool 
+it is use full while building ai-webiste builder
