@@ -10,3 +10,7 @@ part-2
 -guardrails have 3 parts run the tool with time limit then askuser approval for risky tasks like command line tools then turncate the output which reduce the token cost
 -also learn how to use promise.all for parallel tool calling and also know for(const call of toolcall)is run signle tool 
 it is use full while building ai-webiste builder
+
+part-3
+-learn how to implement guardrails inside a tools how implement ask human approval 
+-create a bash tool

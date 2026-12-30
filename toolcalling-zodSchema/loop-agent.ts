@@ -1,6 +1,6 @@
 import { OpenAI } from "openai";
 import "dotenv/config";
-import { executeTool, toolsForApi } from "./tools";
+import { executeTool, toolsForApi } from "./tools-2";
 
 const apiKey = process.env.GEMINI_API_KEY;
 type Message = OpenAI.Chat.ChatCompletionMessageParam;
@@ -85,7 +85,6 @@ async function runAgent(messages: Message[], prompt: string): Promise<string> {
 const messages: Message[] = [SYSYTEM_PROMPT];
 const ans = await runAgent(
   messages,
-  "print contents of learn.txt and give me the secret code also tell me what is weather in bbsr today",
+  "inside sandbox create a todo app using html css and js and run that using go live ",
 );
 console.log(`AI:${ans}`);
-console.log(JSON.stringify(messages, null, 2));
